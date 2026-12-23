@@ -1,4 +1,5 @@
 ---
+seo_title: "sartoriuslib: Python Driver for Sartorius Lab Balances"
 description: Python library for Sartorius lab balances over serial — async-first xBPI and SBI protocols, sync facade, fake transport, manager, and streaming sinks.
 ---
 

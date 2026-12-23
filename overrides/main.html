@@ -1,5 +1,14 @@
 {% extends "base.html" %}
 
+{# A page can set its whole <title> with "seo_title" in its front matter. #}
+{% block htmltitle %}
+  {% if page.meta and page.meta.seo_title %}
+    <title>{{ page.meta.seo_title }}</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
+
 {% block extrahead %}
   <meta name="google-site-verification" content="yiOLjE8pMqPf7SkOBeMfdlXZKWNTVn1TYP51Lbwo5T8" />
 {% endblock %}
